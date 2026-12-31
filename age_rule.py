@@ -10,10 +10,6 @@ else:
     age = 79
 
 print("Expected age:", age)
-<<<<<<< HEAD
 print("This is your expected age dont worry too much")
 print("checking how diff works")
 print("checking how governance rules work")
-=======
-print("This is your expected age dont worry too much")
->>>>>>> parent of 235c767 (added last line)
