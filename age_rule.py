@@ -1,4 +1,4 @@
-bmi = float(input("Enter BMI: "))
+bmi = float(input("Enter the body mass index BMI: "))
 
 if bmi < 20:
     age = 75
